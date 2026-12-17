@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>box-sizing Demo</title>
+
+  <style>
+    /* A reference bar exactly 200px wide, to compare against */
+    .ruler {
+      width: 200px;
+      height: 20px;
+      background-color: lightgray;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+
+    /* Same width, padding, and border for both boxes */
+    .box {
+      width: 200px;
+      padding: 20px;
+      border: 5px solid royalblue;
+      background-color: lightblue;
+      margin-bottom: 20px;
+    }
+
+    .content-box {
+      box-sizing: content-box; /* the default */
+    }
+
+    .border-box {
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>box-sizing Demo</h2>
+
+  <div class="ruler">200px ruler</div>
+
+  <div class="box content-box">
+    content-box<br>
+    Total width = 250px
+  </div>
+
+  <div class="box border-box">
+    border-box<br>
+    Total width = 200px
+  </div>
+
+</body>
+</html>

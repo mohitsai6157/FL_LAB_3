@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Selectors</title>
+
+  <style>
+    /* Class selector: use a dot (.) followed by the class name */
+    .urgent {
+      color: white;
+      background-color: crimson;
+      font-weight: bold;
+    }
+
+    .normal {
+      color: darkblue;
+      background-color: #e7f1ff;
+    }
+
+    .done {
+      color: gray;
+      text-decoration: line-through;
+    }
+
+    /* Shared style for every item that uses this class */
+    .task {
+      padding: 8px;
+      margin-bottom: 5px;
+      list-style: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My To-Do List</h1>
+
+  <ul>
+    <li class="task urgent">Pay electricity bill</li>
+    <li class="task urgent">Submit assignment</li>
+    <li class="task normal">Buy groceries</li>
+    <li class="task normal">Call a friend</li>
+    <li class="task done">Clean the room</li>
+    <li class="task done">Water the plants</li>
+  </ul>
+
+  <li>This list item has no class, so it has no custom style.</li>
+
+</body>
+</html>

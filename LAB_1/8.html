@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>::before Pseudo-element</title>
+
+  <style>
+    /* Insert a decorative symbol before every h1 */
+    h1::before {
+      content: "★ ";
+      color: gold;
+    }
+
+    /* Insert a text label before every h2 */
+    h2::before {
+      content: "Note: ";
+      color: crimson;
+      font-size: 0.7em;
+      text-transform: uppercase;
+      background-color: #ffe5e5;
+      padding: 2px 6px;
+      margin-right: 8px;
+      border-radius: 4px;
+    }
+
+    /* Only headings with this class get a different symbol */
+    h2.tip::before {
+      content: "💡 ";
+      background: none;
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to My Page</h1>
+
+  <h2>Remember to save your work</h2>
+  <p>The label before this heading is added by CSS, not written in the HTML.</p>
+
+  <h2 class="tip">Use classes to customize</h2>
+  <p>This heading uses a different symbol because of the <code>tip</code> class.</p>
+
+</body>
+</html>

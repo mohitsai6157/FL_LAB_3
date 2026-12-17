@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-class and Pseudo-element</title>
+
+  <style>
+    /* Pseudo-class: styles an element in a certain state (here, mouse over it) */
+    a:hover {
+      color: white;
+      background-color: darkorange;
+    }
+
+    button:hover {
+      background-color: seagreen;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Pseudo-element: styles a specific part of an element (here, its first letter) */
+    p::first-letter {
+      font-size: 2.5em;
+      font-weight: bold;
+      color: crimson;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Pseudo Demo</h1>
+
+  <p>This paragraph starts with a large red letter because of the ::first-letter pseudo-element. The rest of the text is normal.</p>
+
+  <p>Every paragraph gets the same first-letter style, since the selector targets all p elements.</p>
+
+  <a href="https://www.example.com" target="_blank">Hover over this link</a>
+
+  <br><br>
+
+  <button>Hover over this button</button>
+
+</body>
+</html>

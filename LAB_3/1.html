@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Static vs Relative</title>
+
+  <style>
+    .box {
+      width: 150px;
+      height: 50px;
+      margin-bottom: 10px;
+      padding: 10px;
+      color: white;
+    }
+
+    .red   { background-color: crimson; }
+    .green { background-color: seagreen; }
+    .blue  { background-color: royalblue; }
+
+    .static-box {
+      position: static;   /* default */
+      top: 30px;          /* ignored */
+      left: 50px;         /* ignored */
+    }
+
+    .relative-box {
+      position: relative;
+      top: 30px;          /* moves down */
+      left: 50px;         /* moves right */
+    }
+  </style>
+</head>
+<body>
+
+  <h2>position: static</h2>
+  <div class="box red">Box 1</div>
+  <div class="box green static-box">Box 2 (static, top and left ignored)</div>
+  <div class="box blue">Box 3</div>
+
+  <h2>position: relative</h2>
+  <div class="box red">Box 1</div>
+  <div class="box green relative-box">Box 2 (relative, moved)</div>
+  <div class="box blue">Box 3</div>
+
+</body>
+</html>

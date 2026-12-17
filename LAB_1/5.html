@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attribute Selector</title>
+
+  <style>
+    /* Attribute selector: matches any <a> whose href contains "http" */
+    a[href*="http"] {
+      color: green;
+      font-weight: bold;
+      text-decoration: none;
+      border-bottom: 2px dotted green;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Link Collection</h1>
+
+  <ul>
+    <li><a href="http://www.example.com">HTTP link (styled)</a></li>
+    <li><a href="https://www.google.com">HTTPS link (styled)</a></li>
+    <li><a href="about.html">Relative link (not styled)</a></li>
+    <li><a href="mailto:test@example.com">Email link (not styled)</a></li>
+    <li><a href="/docs/http-guide.html">Relative link with "http" in the name (styled!)</a></li>
+  </ul>
+
+</body>
+</html>

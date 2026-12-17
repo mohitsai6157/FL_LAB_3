@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padding and Margin</title>
+
+  <style>
+    * {
+      box-sizing: border-box; /* padding and border are included in the width */
+    }
+
+    .row {
+      display: flex;
+      background-color: #eeeeee; /* shows the space around the boxes */
+      margin-bottom: 30px;
+    }
+
+    .box {
+      flex: 1;
+      text-align: center;
+      background-color: white;
+    }
+
+    .red   { border: 3px solid crimson; }
+    .green { border: 3px solid seagreen; }
+    .blue  { border: 3px solid royalblue; }
+
+    /* Row 1: different padding (space INSIDE the border) */
+    .p-small  { padding: 5px; }
+    .p-medium { padding: 25px; }
+    .p-large  { padding: 50px; }
+
+    /* Row 2: different margin (space OUTSIDE the border) */
+    .m-small  { margin: 5px; }
+    .m-medium { margin: 25px; }
+    .m-large  { margin: 50px; }
+
+    /* Row 3: using gap instead of margin */
+    .gap-row {
+      gap: 20px;
+    }
+    .gap-row .box {
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>1. Padding: space inside the border</h3>
+  <div class="row">
+    <div class="box red p-small">Padding 5px</div>
+    <div class="box green p-medium">Padding 25px</div>
+    <div class="box blue p-large">Padding 50px</div>
+  </div>
+
+  <h3>2. Margin: space outside the border</h3>
+  <div class="row">
+    <div class="box red m-small">Margin 5px</div>
+    <div class="box green m-medium">Margin 25px</div>
+    <div class="box blue m-large">Margin 50px</div>
+  </div>
+
+  <h3>3. Gap: even spacing between boxes</h3>
+  <div class="row gap-row">
+    <div class="box red">Box 1</div>
+    <div class="box green">Box 2</div>
+    <div class="box blue">Box 3</div>
+  </div>
+
+</body>
+</html>

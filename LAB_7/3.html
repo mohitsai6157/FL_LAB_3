@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text Styling</title>
+  <style>
+    body { font-family: Verdana, sans-serif; font-size: 16px; }
+
+    h1 { font-family: Georgia, serif; font-size: 40px; font-weight: 900;
+         text-align: center; text-transform: uppercase; }
+    h2 { font-family: "Trebuchet MS", sans-serif; font-weight: normal; font-style: italic;
+         text-align: left; text-decoration: underline; }
+    h3 { font-family: "Courier New", monospace; font-size: 150%;
+         text-align: right; text-decoration: overline; }
+    h4 { font-family: cursive; font-weight: 300;
+         text-transform: capitalize; text-decoration: underline wavy green; }
+    h5 { font-family: fantasy; font-size: large; font-style: oblique;
+         text-align: center; text-transform: lowercase; }
+    h6 { font-family: Arial, sans-serif; font-size: small; font-weight: 600;
+         text-decoration: line-through; }
+
+    .justify { font-family: "Times New Roman", serif; font-size: 20px; text-align: justify; }
+    .upper { font-weight: 300; font-size: x-large; text-transform: uppercase; }
+    .strike { font-weight: bold; font-style: italic; text-decoration: line-through red; }
+    .center { font-family: monospace; text-align: center; text-decoration: underline dotted; }
+  </style>
+</head>
+<body>
+  <h1>Heading 1: centered and uppercase</h1>
+  <p class="justify">This paragraph is justified, so its lines stretch to meet both the left and right edges. Add more text or narrow the window to see the effect clearly on every line except the last one.</p>
+
+  <h2>Heading 2: left and underlined</h2>
+  <p class="upper">This paragraph is transformed to uppercase.</p>
+
+  <h3>Heading 3: right and overlined</h3>
+  <p class="strike">This paragraph has a red line through it.</p>
+
+  <h4>heading 4: capitalized with a wavy underline</h4>
+  <p class="center">This paragraph is centered with a dotted underline.</p>
+
+  <h5>HEADING 5: Forced To Lowercase</h5>
+  <p style="text-align: right;">This paragraph is aligned to the right.</p>
+
+  <h6>Heading 6: struck through</h6>
+  <p style="text-transform: capitalize;">this paragraph capitalizes the first letter of each word.</p>
+</body>
+</html>

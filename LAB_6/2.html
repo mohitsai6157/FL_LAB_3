@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Responsive Navbar</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* The navbar: a flex container */
+    nav ul {
+      display: flex;                  /* items go in a row */
+      justify-content: space-between; /* even spacing between items */
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background-color: royalblue;
+    }
+
+    nav li {
+      flex: 1;                        /* every item gets equal width */
+    }
+
+    nav a {
+      display: block;
+      padding: 15px 20px;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: darkblue;
+    }
+
+    /* 600px wide or less: stack the items */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;       /* row becomes column */
+      }
+
+      nav a {
+        border-bottom: 1px solid darkblue;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h2>Page Content</h2>
+  <p>Resize the browser window below 600px wide and the menu items stack vertically.</p>
+
+</body>
+</html>

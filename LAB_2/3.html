@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>block vs inline vs inline-block</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    /* Same size and spacing for every demo box */
+    .demo div {
+      width: 150px;
+      height: 60px;
+      padding: 10px;
+      margin: 10px;
+      text-align: center;
+    }
+
+    .red   { border: 3px solid crimson; }
+    .green { border: 3px solid seagreen; }
+    .blue  { border: 3px solid royalblue; }
+
+    .demo {
+      background-color: #f2f2f2;
+      margin-bottom: 30px;
+    }
+
+    /* 1. BLOCK */
+    .block-demo div {
+      display: block;
+    }
+
+    /* 2. INLINE */
+    .inline-demo div {
+      display: inline;
+    }
+
+    /* 3. INLINE-BLOCK: three divs side by side */
+    .inline-block-demo div {
+      display: inline-block;
+    }
+
+    /* 4. INLINE-BLOCK with the whitespace gap removed */
+    .no-gap-demo {
+      font-size: 0; /* removes the space characters between the boxes */
+    }
+    .no-gap-demo div {
+      display: inline-block;
+      width: 30%;
+      margin: 0;
+      font-size: 16px; /* restore the text size inside the boxes */
+    }
+  </style>
+</head>
+<body>
+
+  <h3>1. display: block</h3>
+  <div class="demo block-demo">
+    <div class="red">Box 1</div>
+    <div class="green">Box 2</div>
+    <div class="blue">Box 3</div>
+  </div>
+
+  <h3>2. display: inline</h3>
+  <div class="demo inline-demo">
+    <div class="red">Box 1</div>
+    <div class="green">Box 2</div>
+    <div class="blue">Box 3</div>
+  </div>
+
+  <h3>3. display: inline-block (side by side)</h3>
+  <div class="demo inline-block-demo">
+    <div class="red">Box 1</div>
+    <div class="green">Box 2</div>
+    <div class="blue">Box 3</div>
+  </div>
+
+  <h3>4. inline-block without the gap between boxes</h3>
+  <div class="demo no-gap-demo">
+    <div class="red">Box 1</div>
+    <div class="green">Box 2</div>
+    <div class="blue">Box 3</div>
+  </div>
+
+</body>
+</html>

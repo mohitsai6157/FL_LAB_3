@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Blog (Float Layout)</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eeeeee;
+    }
+
+    /* Clearfix: makes a parent wrap around its floated children */
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    /* Page wrapper */
+    .wrapper {
+      width: 90%;
+      max-width: 960px;
+      margin: 0 auto;
+      background-color: white;
+    }
+
+    /* HEADER */
+    header {
+      padding: 20px;
+      background-color: royalblue;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    /* NAVIGATION: floated list items make a horizontal menu */
+    nav {
+      background-color: darkblue;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li {
+      float: left;
+    }
+
+    nav a {
+      display: block;
+      padding: 12px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: royalblue;
+    }
+
+    /* CONTENT AREA: floats left, 70% wide */
+    .content {
+      float: left;
+      width: 70%;
+      padding: 20px;
+    }
+
+    .post {
+      margin-bottom: 25px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #cccccc;
+    }
+
+    .post h2 {
+      margin-top: 0;
+    }
+
+    /* SIDEBAR: floats right, 30% wide */
+    .sidebar {
+      float: right;
+      width: 30%;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+
+    .sidebar h3 {
+      margin-top: 0;
+    }
+
+    .sidebar ul {
+      padding-left: 20px;
+    }
+
+    /* FOOTER: clear: both pushes it below both floated columns */
+    footer {
+      clear: both;
+      padding: 15px;
+      background-color: #333333;
+      color: white;
+      text-align: center;
+    }
+
+    /* Small screens: stack the columns */
+    @media (max-width: 600px) {
+      nav li {
+        float: none;
+      }
+
+      .content,
+      .sidebar {
+        float: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <header>
+      <h1>My Simple Blog</h1>
+      <p>Thoughts about web design</p>
+    </header>
+
+    <nav class="clearfix">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Articles</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- The clearfix on this wrapper keeps it tall enough to hold both columns -->
+    <div class="clearfix">
+
+      <main class="content">
+        <div class="post">
+          <h2>Learning CSS Floats</h2>
+          <p>Posted on January 5</p>
+          <p>Floats move an element to the left or right so that other content can wrap around it. Before Flexbox and Grid, they were the main tool for building page layouts.</p>
+        </div>
+
+        <div class="post">
+          <h2>Why Clearing Matters</h2>
+          <p>Posted on January 12</p>
+          <p>A floated element is taken out of the normal flow. If you don't clear it, the parent collapses and the footer can jump up beside the columns.</p>
+        </div>
+      </main>
+
+      <aside class="sidebar">
+        <h3>Categories</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+        <h3>About Me</h3>
+        <p>I'm a student learning web development.</p>
+      </aside>
+
+    </div>
+
+    <footer>
+      <p>&copy; 2025 My Simple Blog. All rights reserved.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

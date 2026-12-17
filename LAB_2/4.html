@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rounded Corners</title>
+
+  <style>
+    .box {
+      width: 150px;
+      height: 80px;
+      margin: 15px;
+      padding: 10px;
+      background-color: lightblue;
+      border: 3px solid royalblue;
+    }
+
+    .slightly-round {
+      border-radius: 10px;
+    }
+
+    .very-round {
+      border-radius: 40px;
+    }
+
+    .circle {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+    }
+
+    .one-corner {
+      border-top-left-radius: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Rounded Corners</h2>
+
+  <div class="box">No rounding</div>
+  <div class="box slightly-round">10px radius</div>
+  <div class="box very-round">40px radius</div>
+  <div class="box circle">Circle</div>
+  <div class="box one-corner">One corner only</div>
+
+</body>
+</html>

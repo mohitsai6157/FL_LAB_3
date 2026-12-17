@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Responsive Navbar</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* The list */
+    ul {
+      list-style: none;           /* remove bullets */
+      margin: 0;
+      padding: 0;
+      background-color: royalblue;
+    }
+
+    /* The list items */
+    li {
+      display: inline-block;      /* horizontal on wide screens */
+    }
+
+    /* The links */
+    li a {
+      display: block;
+      padding: 15px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    li a:hover {
+      background-color: darkblue;
+    }
+
+    /* NEW in Task 2: screens 600px wide or less */
+    @media (max-width: 600px) {
+      li {
+        display: block;           /* each item on its own line */
+      }
+
+      li a {
+        border-bottom: 1px solid darkblue;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <h2>Page Content</h2>
+  <p>Make the browser window narrower than 600px and the menu becomes vertical.</p>
+
+</body>
+</html>

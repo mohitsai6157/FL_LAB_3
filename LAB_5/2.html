@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rotate Animation</title>
+
+  <style>
+    /* Define the animation steps */
+    @keyframes rotate {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      margin: 50px;
+      background-color: royalblue;
+      color: white;
+      text-align: center;
+      line-height: 100px;
+
+      /* name  duration  timing  repeat */
+      animation: rotate 2s linear infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Rotating Box</h2>
+  <div class="box">Spin</div>
+
+</body>
+</html>

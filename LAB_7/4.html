@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Letter and Word Spacing</title>
+  <style>
+    body { font-family: Verdana, sans-serif; font-size: 16px; line-height: 1.6; }
+
+    h1 { text-align: center; text-transform: uppercase; letter-spacing: 8px; }
+    h2 { font-family: Georgia, serif; letter-spacing: normal; word-spacing: normal; }
+
+    .tight   { letter-spacing: -1px; }
+    .loose   { letter-spacing: 3px; }
+    .em      { letter-spacing: 0.3em; }
+
+    .words-tight { word-spacing: -3px; }
+    .words-loose { word-spacing: 15px; }
+    .words-em    { word-spacing: 1em; }
+
+    .both { letter-spacing: 2px; word-spacing: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Spacing Demo</h1>
+
+  <h2>Letter spacing</h2>
+  <p>Normal: The quick brown fox jumps over the lazy dog.</p>
+  <p class="tight">-1px: The quick brown fox jumps over the lazy dog.</p>
+  <p class="loose">3px: The quick brown fox jumps over the lazy dog.</p>
+  <p class="em">0.3em: The quick brown fox jumps over the lazy dog.</p>
+
+  <h2>Word spacing</h2>
+  <p>Normal: The quick brown fox jumps over the lazy dog.</p>
+  <p class="words-tight">-3px: The quick brown fox jumps over the lazy dog.</p>
+  <p class="words-loose">15px: The quick brown fox jumps over the lazy dog.</p>
+  <p class="words-em">1em: The quick brown fox jumps over the lazy dog.</p>
+
+  <h2>Both together</h2>
+  <p class="both">The quick brown fox jumps over the lazy dog.</p>
+</body>
+</html>
